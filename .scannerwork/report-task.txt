@@ -1,0 +1,8 @@
+organization=zimbra123
+projectKey=nayakswadhin_zm-build
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.69222
+branch=10.0.9
+dashboardUrl=https://sonarcloud.io/dashboard?id=nayakswadhin_zm-build&branch=10.0.9&resolved=false
+ceTaskId=AZomCq39ZdMR4sPyle1D
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZomCq39ZdMR4sPyle1D
